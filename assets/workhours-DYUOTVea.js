@@ -1,0 +1,1 @@
+import{K as e,L as t,q as n}from"./index-DneyR-Ce.js";var r=async n=>t()?{data:{...n,id:Date.now(),createdAt:``,updatedAt:``},err:null}:await e(`/workhours/me`,{data:n}),i=async(e,r)=>t()?{data:{...r,id:e,createdAt:``,updatedAt:``},err:null}:await n(`/workhours/me/${e}`,r);export{i as n,r as t};
