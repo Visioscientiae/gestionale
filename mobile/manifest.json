@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-03T15:07:06.375Z",
+  "android": {
+    "version": "1.0.0",
+    "file": "gestionale-1.0.0.apk",
+    "size": 3583045,
+    "sha256": "de34f93d71ed3487cc5294006aca57f758664c74d3f9c18fb4f8f913cc6f2acb"
+  }
+}
