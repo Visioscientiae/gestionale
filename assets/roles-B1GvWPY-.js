@@ -1,0 +1,1 @@
+var e={Administrator:`Amministratore`,AdministratorEmployee:`Impiegato Amministratore`,Employee:`Impiegato`,Authenticated:`Utente autenticato`,Public:`Pubblico`};function t(t){return t?e[t]??t:``}export{t};
