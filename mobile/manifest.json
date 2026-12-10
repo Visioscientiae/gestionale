@@ -6,13 +6,5 @@
     "file": "gestionale-1.0.0.apk",
     "size": 3583045,
     "sha256": "de34f93d71ed3487cc5294006aca57f758664c74d3f9c18fb4f8f913cc6f2acb"
-  },
-  "ios": {
-    "version": "1.0.0",
-    "file": "gestionale-1.0.0.ipa",
-    "size": 1000690,
-    "sha256": "7f2d9598ec723c1d30aa30bd4aa3dfb4a934a702359a3794e8d348bf1f538a03",
-    "bundleId": "com.example.gestionale",
-    "manifest": "manifest.plist"
   }
 }
